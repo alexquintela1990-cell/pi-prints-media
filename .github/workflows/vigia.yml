@@ -1,0 +1,32 @@
+name: Vigia Pi Prints
+# Se algum post da fila ficou por publicar (Mac desligado, falha), este job FALHA
+# e o GitHub envia um email de aviso ao dono do repositório (chega ao telemóvel).
+on:
+  schedule:
+    - cron: "15 12 * * *"
+    - cron: "15 22 * * *"
+  workflow_dispatch:
+jobs:
+  vigiar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Procurar posts em atraso
+        run: |
+          python3 - <<'PY'
+          import json, glob, sys, datetime as dt
+          from zoneinfo import ZoneInfo
+          agora = dt.datetime.now(ZoneInfo("Europe/Lisbon"))
+          atraso = []
+          for f in sorted(glob.glob("fila/*.json")):
+              for e in json.load(open(f)):
+                  if e.get("feito") or e.get("expirado"): continue
+                  h, m = map(int, e.get("hora", "10:00").split(":"))
+                  quando = dt.datetime.fromisoformat(e["dia"]).replace(hour=h, minute=m, tzinfo=ZoneInfo("Europe/Lisbon"))
+                  if agora - quando > dt.timedelta(hours=2):
+                      atraso.append(f'{e["dia"]} {e["hora"]} {e["tipo"]} · {e.get("titulo","")}')
+          if atraso:
+              print("::error::Pi Prints: %d posts por publicar" % len(atraso))
+              print("\n".join(atraso)); sys.exit(1)
+          print("Tudo publicado.")
+          PY
