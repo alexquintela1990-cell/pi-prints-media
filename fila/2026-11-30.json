@@ -20,7 +20,8 @@
   "urls": [
    "https://raw.githubusercontent.com/alexquintela1990-cell/pi-prints-media/main/2026-11-30/02-story/01.jpg"
   ],
-  "legenda": ""
+  "legenda": "",
+  "expirado": true
  },
  {
   "id": "pi-2026-12-01-03-carrossel",
@@ -47,7 +48,8 @@
   "urls": [
    "https://raw.githubusercontent.com/alexquintela1990-cell/pi-prints-media/main/2026-12-01/04-story/01.jpg"
   ],
-  "legenda": ""
+  "legenda": "",
+  "expirado": true
  },
  {
   "id": "pi-2026-12-02-05-imagem",
@@ -94,7 +96,8 @@
   "urls": [
    "https://raw.githubusercontent.com/alexquintela1990-cell/pi-prints-media/main/2026-12-03/08-story/01.jpg"
   ],
-  "legenda": ""
+  "legenda": "",
+  "expirado": true
  },
  {
   "id": "pi-2026-12-04-09-carrossel",
@@ -121,7 +124,8 @@
   "urls": [
    "https://raw.githubusercontent.com/alexquintela1990-cell/pi-prints-media/main/2026-12-04/10-story/01.jpg"
   ],
-  "legenda": ""
+  "legenda": "",
+  "expirado": true
  },
  {
   "id": "pi-2026-12-05-11-reel",
@@ -144,7 +148,8 @@
   "urls": [
    "https://raw.githubusercontent.com/alexquintela1990-cell/pi-prints-media/main/2026-12-05/12-story/01.jpg"
   ],
-  "legenda": ""
+  "legenda": "",
+  "feito": true
  },
  {
   "id": "pi-2026-12-06-13-story",
@@ -182,7 +187,8 @@
   "link": "https://www.etsy.com/listing/4606529829/jungle-nursery-prints-set-of-6-safari",
   "urls": [
    "https://raw.githubusercontent.com/alexquintela1990-cell/pi-prints-media/main/2026-11-30/15-pin/01.jpg"
-  ]
+  ],
+  "feito": true
  },
  {
   "id": "pi-2026-12-01-16-pin",
@@ -195,7 +201,8 @@
   "link": "https://www.etsy.com/shop/PiStudioPrints",
   "urls": [
    "https://raw.githubusercontent.com/alexquintela1990-cell/pi-prints-media/main/2026-12-01/16-pin/01.jpg"
-  ]
+  ],
+  "feito": true
  },
  {
   "id": "pi-2026-12-01-17-pin",
@@ -208,7 +215,8 @@
   "link": "https://www.etsy.com/shop/PiStudioPrints",
   "urls": [
    "https://raw.githubusercontent.com/alexquintela1990-cell/pi-prints-media/main/2026-12-01/17-pin/01.jpg"
-  ]
+  ],
+  "feito": true
  },
  {
   "id": "pi-2026-12-02-18-pin",
@@ -249,7 +257,8 @@
   "link": "https://www.etsy.com/shop/PiStudioPrints",
   "urls": [
    "https://raw.githubusercontent.com/alexquintela1990-cell/pi-prints-media/main/2026-12-03/20-pin/01.jpg"
-  ]
+  ],
+  "feito": true
  },
  {
   "id": "pi-2026-12-03-21-pin",
@@ -262,7 +271,8 @@
   "link": "https://www.etsy.com/listing/4608231558/science-experiments-for-kids-ages-3-10",
   "urls": [
    "https://raw.githubusercontent.com/alexquintela1990-cell/pi-prints-media/main/2026-12-03/21-pin/01.jpg"
-  ]
+  ],
+  "feito": true
  },
  {
   "id": "pi-2026-12-04-22-pin",
@@ -275,7 +285,8 @@
   "link": "https://www.etsy.com/listing/4606533773/toddler-coloring-book-30-easy-dinosaur",
   "urls": [
    "https://raw.githubusercontent.com/alexquintela1990-cell/pi-prints-media/main/2026-12-04/22-pin/01.jpg"
-  ]
+  ],
+  "feito": true
  },
  {
   "id": "pi-2026-12-04-23-pin",
@@ -288,7 +299,8 @@
   "link": "https://www.etsy.com/shop/PiStudioPrints",
   "urls": [
    "https://raw.githubusercontent.com/alexquintela1990-cell/pi-prints-media/main/2026-12-04/23-pin/01.jpg"
-  ]
+  ],
+  "feito": true
  },
  {
   "id": "pi-2026-12-05-24-pin",
@@ -301,7 +313,8 @@
   "link": "https://www.etsy.com/shop/PiStudioPrints",
   "urls": [
    "https://raw.githubusercontent.com/alexquintela1990-cell/pi-prints-media/main/2026-12-05/24-pin/01.jpg"
-  ]
+  ],
+  "feito": true
  },
  {
   "id": "pi-2026-12-05-25-pin",
@@ -314,7 +327,8 @@
   "link": "https://www.etsy.com/listing/4606529829/jungle-nursery-prints-set-of-6-safari",
   "urls": [
    "https://raw.githubusercontent.com/alexquintela1990-cell/pi-prints-media/main/2026-12-05/25-pin/01.jpg"
-  ]
+  ],
+  "feito": true
  },
  {
   "id": "pi-2026-12-06-26-pin",
