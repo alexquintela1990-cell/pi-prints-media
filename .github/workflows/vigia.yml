@@ -25,6 +25,11 @@ jobs:
                   quando = dt.datetime.fromisoformat(e["dia"]).replace(hour=h, minute=m, tzinfo=ZoneInfo("Europe/Lisbon"))
                   if agora - quando > dt.timedelta(hours=2):
                       atraso.append(f'{e["dia"]} {e["hora"]} {e["tipo"]} · {e.get("titulo","")}')
+          # falta a fila de uma semana inteira? (14/12/2026: a tarefa que cria a semana foi interrompida e nada avisou)
+          seg = agora.date() - dt.timedelta(days=agora.weekday())
+          if not glob.glob(f"fila/{seg}.json"): atraso.append(f"não há fila desta semana ({seg})")
+          prox = seg + dt.timedelta(days=7)
+          if agora.weekday() >= 4 and not glob.glob(f"fila/{prox}.json"): atraso.append(f"ainda não há fila da próxima semana ({prox})")
           if atraso:
               print("::error::Pi Prints: %d posts por publicar" % len(atraso))
               print("\n".join(atraso)); sys.exit(1)
