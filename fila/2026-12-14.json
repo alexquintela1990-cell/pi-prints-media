@@ -123,7 +123,8 @@
   "urls": [
    "https://raw.githubusercontent.com/alexquintela1990-cell/pi-prints-media/main/2026-12-18/10-story/01.jpg"
   ],
-  "legenda": ""
+  "legenda": "",
+  "feito": true
  },
  {
   "id": "pi-2026-12-19-11-reel",
@@ -281,7 +282,8 @@
   "link": "https://www.etsy.com/shop/PiStudioPrints",
   "urls": [
    "https://raw.githubusercontent.com/alexquintela1990-cell/pi-prints-media/main/2026-12-18/22-pin/01.jpg"
-  ]
+  ],
+  "feito": true
  },
  {
   "id": "pi-2026-12-18-23-pin",
@@ -294,7 +296,8 @@
   "link": "https://www.etsy.com/listing/4608231558/science-experiments-for-kids-ages-3-10",
   "urls": [
    "https://raw.githubusercontent.com/alexquintela1990-cell/pi-prints-media/main/2026-12-18/23-pin/01.jpg"
-  ]
+  ],
+  "feito": true
  },
  {
   "id": "pi-2026-12-19-24-pin",
