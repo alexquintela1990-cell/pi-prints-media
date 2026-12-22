@@ -48,7 +48,8 @@
     "urls": [
       "https://raw.githubusercontent.com/alexquintela1990-cell/pi-prints-media/main/2026-12-22/04-story/01.jpg"
     ],
-    "legenda": ""
+    "legenda": "",
+    "feito": true
   },
   {
     "id": "pi-2026-12-23-05-reel",
@@ -192,7 +193,8 @@
     "link": "https://www.etsy.com/listing/4606533773/toddler-coloring-book-30-easy-dinosaur",
     "urls": [
       "https://raw.githubusercontent.com/alexquintela1990-cell/pi-prints-media/main/2026-12-22/16-pin/01.jpg"
-    ]
+    ],
+    "feito": true
   },
   {
     "id": "pi-2026-12-22-17-pin",
@@ -205,7 +207,8 @@
     "link": "https://www.etsy.com/shop/PiStudioPrints",
     "urls": [
       "https://raw.githubusercontent.com/alexquintela1990-cell/pi-prints-media/main/2026-12-22/17-pin/01.jpg"
-    ]
+    ],
+    "feito": true
   },
   {
     "id": "pi-2026-12-23-18-pin",
