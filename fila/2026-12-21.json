@@ -72,7 +72,8 @@
     "urls": [
       "https://raw.githubusercontent.com/alexquintela1990-cell/pi-prints-media/main/2026-12-23/06-story/01.jpg"
     ],
-    "legenda": ""
+    "legenda": "",
+    "feito": true
   },
   {
     "id": "pi-2026-12-24-07-imagem",
@@ -222,7 +223,8 @@
     "link": "https://www.etsy.com/listing/4608231558/science-experiments-for-kids-ages-3-10",
     "urls": [
       "https://raw.githubusercontent.com/alexquintela1990-cell/pi-prints-media/main/2026-12-23/18-pin/01.jpg"
-    ]
+    ],
+    "feito": true
   },
   {
     "id": "pi-2026-12-23-19-pin",
@@ -235,7 +237,8 @@
     "link": "https://www.etsy.com/listing/4606529829/jungle-nursery-prints-set-of-6-safari",
     "urls": [
       "https://raw.githubusercontent.com/alexquintela1990-cell/pi-prints-media/main/2026-12-23/19-pin/01.jpg"
-    ]
+    ],
+    "feito": true
   },
   {
     "id": "pi-2026-12-24-20-pin",
