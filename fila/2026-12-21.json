@@ -124,7 +124,8 @@
     "urls": [
       "https://raw.githubusercontent.com/alexquintela1990-cell/pi-prints-media/main/2026-12-25/10-story/01.jpg"
     ],
-    "legenda": ""
+    "legenda": "",
+    "feito": true
   },
   {
     "id": "pi-2026-12-26-11-reel",
@@ -282,7 +283,8 @@
     "link": "https://www.etsy.com/shop/PiStudioPrints",
     "urls": [
       "https://raw.githubusercontent.com/alexquintela1990-cell/pi-prints-media/main/2026-12-25/22-pin/01.jpg"
-    ]
+    ],
+    "feito": true
   },
   {
     "id": "pi-2026-12-25-23-pin",
@@ -295,7 +297,8 @@
     "link": "https://www.etsy.com/shop/PiStudioPrints",
     "urls": [
       "https://raw.githubusercontent.com/alexquintela1990-cell/pi-prints-media/main/2026-12-25/23-pin/01.jpg"
-    ]
+    ],
+    "feito": true
   },
   {
     "id": "pi-2026-12-26-24-pin",
