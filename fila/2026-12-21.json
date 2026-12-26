@@ -148,7 +148,8 @@
     "urls": [
       "https://raw.githubusercontent.com/alexquintela1990-cell/pi-prints-media/main/2026-12-26/12-story/01.jpg"
     ],
-    "legenda": ""
+    "legenda": "",
+    "feito": true
   },
   {
     "id": "pi-2026-12-27-13-story",
@@ -312,7 +313,8 @@
     "link": "https://www.etsy.com/listing/4608231558/science-experiments-for-kids-ages-3-10",
     "urls": [
       "https://raw.githubusercontent.com/alexquintela1990-cell/pi-prints-media/main/2026-12-26/24-pin/01.jpg"
-    ]
+    ],
+    "feito": true
   },
   {
     "id": "pi-2026-12-26-25-pin",
@@ -325,7 +327,8 @@
     "link": "https://www.etsy.com/listing/4606533773/toddler-coloring-book-30-easy-dinosaur",
     "urls": [
       "https://raw.githubusercontent.com/alexquintela1990-cell/pi-prints-media/main/2026-12-26/25-pin/01.jpg"
-    ]
+    ],
+    "feito": true
   },
   {
     "id": "pi-2026-12-27-26-pin",
