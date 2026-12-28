@@ -19,7 +19,8 @@
   "urls": [
    "https://raw.githubusercontent.com/alexquintela1990-cell/pi-prints-media/main/2026-12-28/02-story/01.jpg"
   ],
-  "legenda": ""
+  "legenda": "",
+  "feito": true
  },
  {
   "id": "pi-2026-12-29-03-carrossel",
@@ -161,7 +162,8 @@
   "link": "https://www.etsy.com/shop/PiStudioPrints",
   "urls": [
    "https://raw.githubusercontent.com/alexquintela1990-cell/pi-prints-media/main/2026-12-28/14-pin/01.jpg"
-  ]
+  ],
+  "feito": true
  },
  {
   "id": "pi-2026-12-28-15-pin",
@@ -174,7 +176,8 @@
   "link": "https://www.etsy.com/shop/PiStudioPrints",
   "urls": [
    "https://raw.githubusercontent.com/alexquintela1990-cell/pi-prints-media/main/2026-12-28/15-pin/01.jpg"
-  ]
+  ],
+  "feito": true
  },
  {
   "id": "pi-2026-12-29-16-pin",
